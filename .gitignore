@@ -1,0 +1,9 @@
+.DS_Store
+/screenshots/
+/trango-towers/
+/PROJECT.md
+/TASKS.md
+/.bundle/
+/vendor/bundle/
+/.jekyll-cache/
+/_site/

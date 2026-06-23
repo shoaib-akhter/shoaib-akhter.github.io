@@ -1,0 +1,15 @@
+title: Shoaib A. Shabbir
+description: Personal site
+url: "https://shoaib-akhter.github.io"
+baseurl: ""
+permalink: /writing/:title/
+timezone: Europe/London
+
+exclude:
+  - README.md
+  - PROJECT.md
+  - TASKS.md
+  - screenshots/
+  - trango-towers/
+  - Gemfile
+  - Gemfile.lock

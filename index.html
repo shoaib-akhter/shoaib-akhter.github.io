@@ -1,0 +1,29 @@
+---
+layout: default
+wide: true
+---
+
+<section class="slideshow" aria-label="Trango Towers slideshow">
+  <div class="slideshow-bar">
+    <div class="slideshow-controls" aria-label="Slideshow controls">
+      <button type="button" class="link-button" data-slideshow-prev>Prev</button>
+      <span aria-hidden="true">|</span>
+      <button type="button" class="link-button" data-slideshow-next>Next</button>
+    </div>
+    <div class="slideshow-counter" data-slideshow-counter>1 of 3</div>
+  </div>
+
+  <img
+    class="slideshow-image"
+    src="{{ '/images/trango-towers/001-1.jpg' | relative_url }}"
+    alt="Black-and-white photograph of the Trango Towers mountain massif"
+    data-slideshow-image
+  >
+
+  <p class="image-credit">
+    Photographs by Tomasz Przychodzien, from
+    <a href="https://przychodzien.com/en/72-faces-of-trango-towers/">72 Faces of Trango Towers</a>.
+  </p>
+</section>
+
+<script src="{{ '/assets/js/slideshow.js' | relative_url }}" defer></script>
